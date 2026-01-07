@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Hexagon Menu</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.ico">
+</head>
+
+<body>
+    <main>
+        <!-- Loading Animation -->
+        <section id="loader-section">
+            <div class="hex-stage">
+                <div class="hexagon-loader-grid">
+                    <div class="row">
+                        <div class="arrow up outer outer-18"></div>
+                        <div class="arrow down outer outer-17"></div>
+                        <div class="arrow up outer outer-16"></div>
+                        <div class="arrow down outer outer-15"></div>
+                        <div class="arrow up outer outer-14"></div>
+                    </div>
+                    <div class="row">
+                        <div class="arrow up outer outer-1"></div>
+                        <div class="arrow down outer outer-2"></div>
+                        <div class="arrow up outer outer-6"></div>
+                        <div class="arrow down outer outer-5"></div>
+                        <div class="arrow up outer outer-4"></div>
+                        <div class="arrow down outer outer-13"></div>
+                        <div class="arrow up outer outer-12"></div>
+                    </div>
+                    <div class="row">
+                        <div class="arrow down outer outer-3"></div>
+                        <div class="arrow up outer outer-4"></div>
+                        <div class="arrow down outer outer-1"></div>
+                        <div class="arrow up outer outer-2"></div>
+                        <div class="arrow down outer outer-3"></div>
+                        <div class="arrow up outer outer-11"></div>
+                        <div class="arrow down outer outer-10"></div>
+                    </div>
+                    <div class="row">
+                        <div class="arrow down outer outer-5"></div>
+                        <div class="arrow up outer outer-6"></div>
+                        <div class="arrow down outer outer-7"></div>
+                        <div class="arrow up outer outer-8"></div>
+                        <div class="arrow down outer outer-9"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Animation -->
+
+
+        <section id="menu-section" class="hidden">
+            <div class="hex-stage">
+                <!-- Menu Container -->
+                <div class="menu-container">
+                    <div class="hex-wrapper">
+
+                        <div class="hexagon home-hex" id="nav-home">
+                            HOME
+                            <div class="face1"></div>
+                            <div class="face2"></div>
+                        </div>
+                        <div class="hex-row">
+                            <div class="hexagon work-feed-hex" id="nav-work-feed">
+                                work
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                            <div class="hexagon work-feed-hex" id="nav-feedback">
+                                feed back
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                            <div class="hexagon project-contact-hex" id="nav-projects">
+                                PROJECT
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                            <div class="hexagon project-contact-hex" id="nav-contact">
+                                CONTACT US
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                            <div class="hexagon blank1-hex" id="nav-blank1">
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                            <div class="hexagon blank2-hex" id="nav-blank2">
+                                <div class="face1"></div>
+                                <div class="face2"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--music pop up-->
+        <section id="music-pop-up" class="hidden">
+
+            <div class="music-player" id="musicPlayer">
+                <div class="music-player-header">
+                    <div class="music-now-playing">Now Playing</div>
+                    <button class="music-close" id="musicClose">×</button>
+                </div>
+
+                <div class="music-info">
+                    <div class="music-title">Wanna Be Yours (Instrumentals)</div>
+                    <div class="music-artist"> ━●─── </div>
+                </div>
+
+                <audio id="backgroundMusic" loop>
+                    <source src="assets/music.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+
+                <div class="music-controls">
+                    <button class="music-btn" id="musicPlayPause">▶</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <!--
+        -->
+
+    </main>
+    <script src="assets/script/script.js"></script>
+</body>
+
+</html>
